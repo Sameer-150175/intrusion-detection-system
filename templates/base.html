@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Intrusion Detection System</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <h1>IDS</h1>
+    <nav>
+      <a href="/">Dashboard</a>
+      <a href="/alerts">Alerts</a>
+      <a href="/traffic">Traffic</a>
+      <a href="/reports">Reports</a>
+      <a href="/logout">Logout</a>
+    </nav>
+  </aside>
+  <main class="content">
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>

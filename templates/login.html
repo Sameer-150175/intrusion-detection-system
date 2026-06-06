@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IDS Login</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body class="login-body">
+  <form class="login-card" method="post">
+    <p class="eyebrow">Security Operations</p>
+    <h1>Intrusion Detection System</h1>
+    {% if error %}<p class="error">{{ error }}</p>{% endif %}
+    <label>Email<input name="email" value="admin@example.com"></label>
+    <label>Password<input name="password" type="password" value="ChangeMe123!"></label>
+    <button>Sign in</button>
+  </form>
+</body>
+</html>

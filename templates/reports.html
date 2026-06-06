@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Reports</h2>
+<section class="panel">
+  <p>Export the current alert and traffic summary as JSON for incident handoff.</p>
+  <a class="button" href="/api/reports/export">Download JSON Report</a>
+  <pre>{{ stats }}</pre>
+</section>
+{% endblock %}

@@ -1,0 +1,17 @@
+services:
+  ids:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      - IDS_SECRET_KEY=change-this-secret
+      - IDS_ADMIN_EMAIL=admin@example.com
+      - IDS_ADMIN_PASSWORD=ChangeMe123!
+      - IDS_DATABASE_PATH=/app/data/ids.sqlite
+    volumes:
+      - ids-data:/app/data
+    cap_add:
+      - NET_RAW
+      - NET_ADMIN
+volumes:
+  ids-data:

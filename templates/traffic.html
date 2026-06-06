@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Traffic</h2>
+<section class="panel">
+  <table>
+    <thead><tr><th>ID</th><th>Protocol</th><th>Source</th><th>Destination</th><th>Port</th><th>Preview</th></tr></thead>
+    <tbody>
+    {% for packet in packets %}
+      <tr><td>{{ packet.id }}</td><td>{{ packet.protocol }}</td><td>{{ packet.src_ip }}</td><td>{{ packet.dst_ip }}</td><td>{{ packet.dst_port }}</td><td>{{ packet.payload_preview }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}
